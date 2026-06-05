@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Space Travel",
+  "description": "A polished cinematic space-travel landing page featuring high-fidelity video backgrounds, shared liquid-glass design system, and immersive crossfading motion canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
